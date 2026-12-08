@@ -2,6 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { Pause, Play, SkipBack, SkipForward } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import {
+  BIRTHDAY,
+  BIRTHDAY_TRACKS,
   LOVE,
   LOVE_TRACKS,
   LETS_DANCE,
@@ -14,7 +16,7 @@ import { cn } from "@/lib/utils";
 export const Route = createFileRoute("/album")({
   component: AlbumPage,
   head: () => ({
-    meta: [{ title: "Love Never Fails — Mr. Really?!" }],
+    meta: [{ title: "Happy Birthday to Who?! — Mr. Really?!" }],
   }),
 });
 
@@ -27,6 +29,7 @@ function formatTime(sec: number) {
 
 function AlbumPage() {
  const albums = [
+  { record: BIRTHDAY, tracks: BIRTHDAY_TRACKS },
   { record: LOVE, tracks: LOVE_TRACKS },
   { record: LETS_DANCE, tracks: LETS_DANCE_TRACKS },
   { record: RECORD, tracks: TRACKS },
@@ -48,6 +51,7 @@ function AlbumPage() {
     el.src = track.preview;
     el.load();
     setProgress(0);
+    setDuration(0);
     if (playing) {
       void el.play().catch(() => setPlaying(false));
     }
@@ -161,11 +165,13 @@ function AlbumPage() {
           <h1 className="mt-5 font-display text-5xl md:text-7xl">{record.title}</h1>
           <p className="mt-3 font-display text-2xl italic text-paper-dim">{record.artist}</p>
           <p className="mt-5 text-sm tracking-[0.16em] text-muted uppercase">
-            {record.released} · {record.tracks} tracks · {record.genre}
+            {record.released} · {record.tracks} tracks{record.genre ? ` · ${record.genre}` : ""}
           </p>
           <p className="mt-4 max-w-md text-paper-dim">
             Click a track to hear the preview.
-            {record.stores.length > 1
+            {record === BIRTHDAY
+              ? " Full album on Amazon Music."
+              : record.stores.length > 1
               ? " Full album on Tidal, Spotify, Apple Music, and the rest."
               : " Full album on Apple Music."}
           </p>

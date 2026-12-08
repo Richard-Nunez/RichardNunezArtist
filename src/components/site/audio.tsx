@@ -8,13 +8,26 @@ import {
 } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import {
+  BIRTHDAY,
+  BIRTHDAY_TRACKS,
   LOVE,
   LOVE_TRACKS,
   RECORD,
   TRACKS,
 } from "@/data/site";
 
+const BIRTHDAY_PLAYLIST = [
+  BIRTHDAY_TRACKS[6],
+  ...BIRTHDAY_TRACKS.filter((track) => track.n !== 7),
+].map((track) => ({
+  ...track,
+  album: BIRTHDAY.title,
+  cover: BIRTHDAY.cover,
+}));
+
 const PLAYLIST = [
+  ...BIRTHDAY_PLAYLIST,
+
   ...LOVE_TRACKS.map((track) => ({
     ...track,
     album: LOVE.title,

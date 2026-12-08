@@ -32,7 +32,7 @@ export const NAV = [
   { to: "/snaps", label: "Snaps" },
   { to: "/bio", label: "Life" },
   { to: "/studio", label: "Studio" },
-  { to: "/album", label: "Album" },
+  { to: "/album", label: "Music" },
   { to: "/podcast", label: "Podcast" },
   { to: "/book", label: "Book" },
   { to: "/press", label: "Press" },
@@ -3545,6 +3545,47 @@ export const WORKS = [
     note: "Silver hair built up off the canvas. Red mouth.",
     home: false,
   },
+] as const;
+
+export const BIRTHDAY = {
+  artist: "Mr. Really?!",
+  title: "Happy Birthday to Who?!",
+  released: "November 30, 2026",
+  genre: "",
+  label: "Really Establishment",
+  copyright: "℗© Really Establishment",
+  tracks: 21,
+  cover: "https://m.media-amazon.com/images/I/51O6G9RFDBL.jpg",
+  stores: [
+    { id: "apple", label: "Apple Music", href: "https://music.apple.com/us/album/happy-birthday-to-who/6840960244?i=6840960251&uo=4" },
+    { id: "tidal", label: "Tidal", href: "https://tidal.com/artist/86009356/u" },
+    { id: "amazon", label: "Amazon Music", href: "https://music.amazon.com/albums/B0HTC2HVF4" },
+  ],
+} as const;
+
+// Add authorized audio files to public/songs/happy-birthday-to-who/.
+export const BIRTHDAY_TRACKS = [
+  { n: 1, title: "Finally?!", time: "3:38", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/93/e4/9993e4b3-d32f-10a4-5771-b61903ddf36c/mzaf_11568926660551369835.plus.aac.p.m4a" },
+  { n: 2, title: "Already?!", time: "1:49", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/39/21/28/3921289f-0bab-baa9-1627-1dea501cabc3/mzaf_1170269366474178018.plus.aac.p.m4a" },
+  { n: 3, title: "Acapella This?!", time: "1:25", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/80/a9/2080a9e0-04d7-f2bd-2ff2-da7cd45b5421/mzaf_8736513520453556284.plus.aac.p.m4a" },
+  { n: 4, title: "Willimina, What Time Is It?!", time: "1:54", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/b0/bf/56b0bf43-2579-e9ad-bb03-2d8d6b846663/mzaf_12148051573428256428.plus.aac.p.m4a" },
+  { n: 5, title: "My Birthday Anthem?!", time: "2:43", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/33/50/2b33509d-312b-8eae-8ca1-c6a4efc39003/mzaf_808220311379503958.plus.aac.p.m4a" },
+  { n: 6, title: "Vanessa?!", time: "2:57", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/37/12/d13712aa-c13f-7fa4-b191-ec7f023613a7/mzaf_6764238009122254563.plus.aac.p.m4a" },
+  { n: 7, title: "Happy Birthday to Who?!", time: "3:36", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/5a/e9/0a5ae95c-f548-77ba-d4bb-d0424a800b8c/mzaf_6339632920214681626.plus.aac.p.m4a" },
+  { n: 8, title: "Obviously?!", time: "2:04", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/fd/31/98fd3164-c471-353c-22a5-7834c6975283/mzaf_8162916367564429537.plus.aac.p.m4a" },
+  { n: 9, title: "Welcome To My Birthday?!", time: "2:38", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/e1/33/06e1332c-cb22-7943-de7d-99f28c183eee/mzaf_7115213680768144889.plus.aac.p.m4a" },
+  { n: 10, title: "Club JUNGLE?!", time: "3:16", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/37/53/543753ea-f25f-eb8e-880a-f259b7351591/mzaf_16902496696169970550.plus.aac.p.m4a" },
+  { n: 11, title: "My \"Beautiful\" Birthday?!", time: "2:38", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/42/cf/2242cfdb-ed1a-8d20-9ed7-6a15a6bffb1f/mzaf_9103421187899789372.plus.aac.p.m4a" },
+  { n: 12, title: "Happy Birthday to \"Erica\" Who?!", time: "2:22", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/50/ed/d750ed48-3810-f26b-9a2c-3dde1d4464f0/mzaf_8728723695144455225.plus.aac.p.m4a" },
+  { n: 13, title: "Happy Birthday to \"Ryan\" Who?!", time: "2:36", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/3f/8e/7f3f8ebc-6840-c9c8-0cd2-7dfbc3120b30/mzaf_14921131536401853824.plus.aac.p.m4a" },
+  { n: 14, title: "It's My Birthday?!", time: "2:21", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/29/b8/fe29b804-443c-43b7-372d-dcb7c788c33a/mzaf_8293835665812666856.plus.aac.p.m4a" },
+  { n: 15, title: "Its Who's Birthday?!", time: "2:12", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/a2/d0/38a2d057-3b68-7757-b4ac-5db35baaf792/mzaf_10840354090192896621.plus.aac.p.m4a" },
+  { n: 16, title: "Happy Birthday To Me?!", time: "2:37", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/ad/b1/a8adb144-fdeb-ee87-ed6d-4c6ec6305e0e/mzaf_348208575812069273.plus.aac.p.m4a" },
+  { n: 17, title: "Why Not \"Me\"?!", time: "1:50", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/bb/0d/a0bb0d66-a5dc-34c6-0ac5-3891fd003ee3/mzaf_10081822252838344533.plus.aac.p.m4a" },
+  { n: 18, title: "Happy Birthday To \"Zoey\" Who?!", time: "2:37", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/c1/9a/89c19a0e-b1fe-7c99-c2e3-c35dc4917506/mzaf_527963793172808122.plus.aac.p.m4a" },
+  { n: 19, title: "A Cowboy's Birthday Song?!", time: "2:14", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/0f/5d/ba0f5ded-be94-78d5-a853-d5a40fff4ad6/mzaf_1687156633957255499.plus.aac.p.m4a" },
+  { n: 20, title: "Porque, It's My Birthday?!", time: "2:10", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/57/f6/2757f6ba-b6fd-81f0-6a04-fa23c31d6632/mzaf_2703174328066045550.plus.aac.p.m4a" },
+  { n: 21, title: "Enough Said?!", time: "2:13", preview: "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/59/e3/be59e390-5d11-bfd9-52c2-15396e877bcb/mzaf_10366659692593142770.plus.aac.p.m4a" },
 ] as const;
 
 export const RECORD = {
